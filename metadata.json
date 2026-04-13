@@ -1,0 +1,5 @@
+{
+  "name": "Remix: VMC Robotic Leg Simulator",
+  "description": "Interactive 5-bar linkage mechanism visualization for robotic leg (Virtual Model Control) simulation with real-time kinematics and draggable joints.",
+  "requestFramePermissions": []
+}
